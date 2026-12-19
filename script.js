@@ -11,16 +11,16 @@ function renderCards(lang){
  document.querySelector('#direction-grid').innerHTML=d.directions.map((x,i)=>`<article class="card"><span class="num">${String(i+1).padStart(2,'0')}</span><h3>${x[0]}</h3><p>${x[1]}</p><span class="tag ${x[2]==='Implemented'?'impl':x[2]==='Experimental'?'exp':'plan'}">${x[2]}</span></article>`).join('');
  document.querySelector('#principle-grid').innerHTML=d.principles.map((x,i)=>`<article class="card"><span class="num">0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join('');
 }
-function setLang(lang){
- if(!T[lang])lang='uk';
+function setLang(lang,saveChoice=false){
+ if(!T[lang])lang='en';
  document.documentElement.lang=lang==='uk'?'uk':'en';
  document.title=T[lang].title;
  document.querySelector('meta[name="description"]').content=T[lang].description;
  document.querySelectorAll('[data-i18n]').forEach(el=>{const v=T[lang][el.dataset.i18n];if(v)el.textContent=v});
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
- try{localStorage.setItem('orion-lang',lang)}catch(e){}
+ if(saveChoice){try{localStorage.setItem('orion-lang-choice',lang)}catch(e){}}
  renderCards(lang);
 }
-document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-let saved='uk';try{saved=localStorage.getItem('orion-lang')||'uk'}catch(e){}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang,true)));
+let saved='en';try{saved=localStorage.getItem('orion-lang-choice')||'en'}catch(e){}
 setLang(saved);
