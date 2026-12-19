@@ -21,8 +21,8 @@
 <meta name="twitter:image" content="https://layikon.github.io/orion-website/assets/orion-drone.svg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ORION — DJI Diagnostics & Service","url":"https://layikon.github.io/orion-website/","inLanguage":["en","uk"],"description":"A modular DJI diagnostics, service and repair platform built around verified technical evidence."}</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261219-hero-modules">
-<script src="script.js?v=20261219-icons3" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261219-journey">
+<script src="script.js?v=20261219-journey" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
@@ -78,50 +78,31 @@
     <article><strong>04</strong><h3 data-i18n="hc4t">CALIBRATION</h3><p data-i18n="hc4">Research into service procedures for replaced components.</p><span class="tag plan">Planned</span></article>
   </div>
 </section>
-<section class="section status-section" id="status" aria-labelledby="status-title">
-  <div class="status-heading">
+<section class="section journey-section" id="status" aria-labelledby="status-title">
+  <div class="journey-head">
     <div>
-      <p class="eyebrow" data-i18n="statusEyebrow">DEVELOPMENT STATUS</p>
-      <h2 id="status-title" data-i18n="statusHeading">Progress built on verified milestones</h2>
-      <p class="section-lead" data-i18n="statusIntro">A transparent view of what is implemented, what is being explored and what still requires real-hardware validation.</p>
+      <p class="eyebrow" data-i18n="journeyEyebrow">ORION DEVELOPMENT JOURNEY</p>
+      <h2 id="status-title" data-i18n="journeyTitle">From flight data to verified repair intelligence</h2>
+      <p class="section-lead" data-i18n="journeyIntro">ORION is growing step by step: first understanding the data, then validating diagnostics on real hardware, and only then expanding service capability.</p>
     </div>
-    <div class="status-updated"><span class="status-live-dot"></span><span data-i18n="statusUpdated">LAST VERIFIED UPDATE</span><strong>19.12.2026</strong></div>
+    <div class="journey-now"><span class="journey-pulse" aria-hidden="true"></span><span data-i18n="journeyNowLabel">CURRENT POSITION</span><strong data-i18n="journeyNow">FlightRecord structure &amp; data access</strong></div>
   </div>
-  <div class="progress-layout">
-    <article class="milestone-card">
-      <div class="milestone-top"><span class="milestone-label" data-i18n="milestoneLabel">LATEST ACCEPTED MILESTONE</span><span class="tag impl" data-i18n="milestoneDone">ACCEPTED</span></div>
-      <div class="milestone-number">7.3.7</div>
-      <h3 data-i18n="milestoneTitle">Structural index of verified FlightRecord records</h3>
-      <p data-i18n="milestoneText">The parser now builds a structural index while preserving record order and unknown types, without interpreting record bodies.</p>
-      <div class="milestone-progress-head"><span data-i18n="milestoneProgress">MILESTONE COMPLETION</span><strong>100%</strong></div>
-      <div class="progress-track" role="progressbar" aria-label="Accepted milestone completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div>
-      <p class="milestone-footnote" data-i18n="milestoneFootnote">100% refers only to this accepted milestone — not to the entire ORION platform.</p>
-    </article>
-    <aside class="overall-card">
-      <span class="overall-kicker" data-i18n="overallKicker">WHOLE PLATFORM</span>
-      <strong class="overall-value">—</strong>
-      <h3 data-i18n="overallTitle">Overall percentage not published</h3>
-      <p data-i18n="overallText">The full platform scope is still evolving. A global percentage would be misleading until milestones and their weights are formally defined.</p>
-      <div class="overall-rule"><span></span></div>
-      <small data-i18n="overallNote">No decorative or estimated progress figures.</small>
-    </aside>
+  <div class="journey-stage">
+    <div class="journey-track" aria-hidden="true"><span class="journey-fill"></span><span class="journey-comet"></span></div>
+    <ol class="journey-points">
+      <li class="journey-point is-done" style="--x:4%;--delay:.05s"><span class="journey-node">✓</span><span class="journey-state" data-i18n="journeyDone">ACHIEVED</span><h3 data-i18n="journeyP1Title">Service foundation</h3><p data-i18n="journeyP1Text">Catalogue, error knowledge, repair journal and preliminary diagnostics.</p></li>
+      <li class="journey-point is-done" style="--x:27%;--delay:.25s"><span class="journey-node">✓</span><span class="journey-state" data-i18n="journeyDone">ACHIEVED</span><h3 data-i18n="journeyP2Title">FlightRecord structure</h3><p data-i18n="journeyP2Text">Safe local intake and structural checks for v13–v14 records.</p></li>
+      <li class="journey-point is-current" style="--x:50%;--delay:.5s" aria-current="step"><span class="journey-node"><i></i></span><span class="journey-state" data-i18n="journeyCurrent">WE ARE HERE</span><h3 data-i18n="journeyP3Title">Data access</h3><p data-i18n="journeyP3Text">Deepening FlightRecord structure work toward legitimate data access.</p></li>
+      <li class="journey-point is-next" style="--x:73%;--delay:.75s"><span class="journey-node">04</span><span class="journey-state" data-i18n="journeyNext">AHEAD</span><h3 data-i18n="journeyP4Title">Hardware validation</h3><p data-i18n="journeyP4Text">Model-specific diagnostics proven on real DJI equipment.</p></li>
+      <li class="journey-point is-future" style="--x:96%;--delay:.95s"><span class="journey-node">05</span><span class="journey-state" data-i18n="journeyFuture">LONG-TERM</span><h3 data-i18n="journeyP5Title">Service platform</h3><p data-i18n="journeyP5Text">Calibration, firmware, batteries and repair intelligence.</p></li>
+    </ol>
   </div>
-  <div class="status-subheading"><div><p class="eyebrow" data-i18n="timelineEyebrow">DEVELOPMENT TRACK</p><h3 data-i18n="timelineTitle">From foundations to verified hardware work</h3></div><span class="status-caption" data-i18n="timelineCaption">Current position is highlighted</span></div>
-  <div class="milestone-track">
-    <article class="track-item done"><span class="track-index">01</span><div><span class="track-state" data-i18n="trackDone">FOUNDATION IN PLACE</span><h4 data-i18n="trackFoundationTitle">Core application and service records</h4><p data-i18n="trackFoundationText">Reference catalogue, error database, repair journal and preliminary diagnostic workflows.</p></div></article>
-    <article class="track-item current"><span class="track-index">02</span><div><span class="track-state" data-i18n="trackCurrent">CURRENT RESEARCH</span><h4 data-i18n="trackCurrentTitle">FlightRecord structure and data access</h4><p data-i18n="trackCurrentText">Structural parsing and indexing are being developed with strict boundaries and explicit validation.</p></div></article>
-    <article class="track-item pending"><span class="track-index">03</span><div><span class="track-state" data-i18n="trackPending">REQUIRES VALIDATION</span><h4 data-i18n="trackHardwareTitle">Real-device diagnostics</h4><p data-i18n="trackHardwareText">Model-specific checks and hardware workflows must be validated on actual DJI equipment.</p></div></article>
-    <article class="track-item future"><span class="track-index">04</span><div><span class="track-state" data-i18n="trackFuture">FUTURE DEVELOPMENT</span><h4 data-i18n="trackFutureTitle">Calibration, firmware and repair intelligence</h4><p data-i18n="trackFutureText">Advanced service functions will be introduced only when their technical basis is established.</p></div></article>
+  <div class="journey-latest">
+    <div class="journey-latest-mark"><span data-i18n="journeyLatestLabel">LATEST ACCEPTED RESULT</span><strong>Stage 7.3.7</strong></div>
+    <div><h3 data-i18n="journeyLatestTitle">Structural index of verified FlightRecord records</h3><p data-i18n="journeyLatestText">Record order and unknown types are preserved, without interpreting record content.</p></div>
+    <div class="journey-stage-progress"><div><span data-i18n="journeyStageProgress">THIS STAGE</span><strong>100%</strong></div><div class="journey-mini-track" role="progressbar" aria-label="Stage 7.3.7 completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div><small data-i18n="journeyStageNote">Stage completion only — not the whole platform.</small></div>
   </div>
-  <div class="status-subheading modules-heading"><div><p class="eyebrow" data-i18n="moduleStatusEyebrow">CAPABILITY MAP</p><h3 data-i18n="moduleStatusTitle">Status by platform direction</h3></div></div>
-  <div class="status-module-grid">
-    <article class="status-module"><span class="module-code">01 / DATA</span><h4>Flight Data &amp; Logs</h4><span class="tag exp" data-i18n="statusExperimental">EXPERIMENTAL</span><p data-i18n="moduleFlightText">Structural FlightRecord analysis and indexing. Telemetry interpretation is not claimed.</p></article>
-    <article class="status-module"><span class="module-code">02 / SERVICE</span><h4 data-i18n="moduleServiceTitle">Repair records &amp; error knowledge</h4><span class="tag impl" data-i18n="statusImplemented">IMPLEMENTED</span><p data-i18n="moduleServiceText">Reference catalogue, error records and repair journal are available in the current application.</p></article>
-    <article class="status-module"><span class="module-code">03 / HARDWARE</span><h4 data-i18n="moduleHardwareTitle">Hardware diagnostics</h4><span class="tag unv" data-i18n="statusUnverified">UNVERIFIED</span><p data-i18n="moduleHardwareText">Real-device connectivity and model-specific diagnostic coverage still need hardware testing.</p></article>
-    <article class="status-module"><span class="module-code">04 / SERVICE</span><h4 data-i18n="moduleCalibrationTitle">Calibration workflows</h4><span class="tag plan" data-i18n="statusPlanned">PLANNED</span><p data-i18n="moduleCalibrationText">Service procedures and calibration after component replacement remain future work.</p></article>
-    <article class="status-module"><span class="module-code">05 / POWER</span><h4>Battery &amp; BMS</h4><span class="tag plan" data-i18n="statusPlanned">PLANNED</span><p data-i18n="moduleBatteryText">Battery cell, cycle and protection-state analysis is a planned direction.</p></article>
-    <article class="status-module"><span class="module-code">06 / FIRMWARE</span><h4>Firmware Intelligence</h4><span class="tag plan" data-i18n="statusPlanned">PLANNED</span><p data-i18n="moduleFirmwareText">Firmware compatibility and change analysis remain planned research areas.</p></article>
-  </div>
+  <div class="journey-horizon"><span data-i18n="journeyHorizonLabel">ON THE HORIZON</span><p><span data-i18n="journeyH1">Telemetry</span><i>·</i><span data-i18n="journeyH2">Hardware modules</span><i>·</i><span data-i18n="journeyH3">Battery &amp; BMS</span><i>·</i><span data-i18n="journeyH4">Calibration</span><i>·</i><span data-i18n="journeyH5">Firmware analysis</span><i>·</i><span data-i18n="journeyH6">Service operations</span><i>·</i><span data-i18n="journeyH7">Repair knowledge</span></p></div>
 </section>
 <section class="section" id="about">
   <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT ORION</p>
