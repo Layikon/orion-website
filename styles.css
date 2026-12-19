@@ -146,3 +146,5 @@ h1{font-size:clamp(44px,14vw,68px)}.hero-cards{left:16px;right:16px;bottom:18px;
 }
 @media(prefers-reduced-motion:reduce){.journey-pulse{animation:none}.journey-fill,.journey-comet,.journey-point,.journey-mini-track span{transition:none}.journey-point{opacity:1;transform:none}.journey-point.is-next{opacity:.72}.journey-point.is-future{opacity:.58}}
 .tag.unv{color:#ff8f86}
+
+.journey-steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}.journey-steps li{display:flex;gap:10px;align-items:flex-start;color:#d5ddd8;font-size:14.5px;line-height:1.5}.journey-steps li>span:first-child{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:rgba(168,245,46,.14);color:var(--lime);font-size:13px;font-weight:900}
