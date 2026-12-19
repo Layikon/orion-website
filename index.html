@@ -21,8 +21,8 @@
 <meta name="twitter:image" content="https://layikon.github.io/orion-website/assets/orion-drone.svg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ORION — DJI Diagnostics & Service","url":"https://layikon.github.io/orion-website/","inLanguage":["en","uk"],"description":"A modular DJI diagnostics, service and repair platform built around verified technical evidence."}</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261219-journey">
-<script src="script.js?v=20261219-journey" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261219-status2">
+<script src="script.js?v=20261219-status2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
@@ -83,26 +83,26 @@
     <div>
       <p class="eyebrow" data-i18n="journeyEyebrow">ORION DEVELOPMENT JOURNEY</p>
       <h2 id="status-title" data-i18n="journeyTitle">From flight data to verified repair intelligence</h2>
-      <p class="section-lead" data-i18n="journeyIntro">ORION is growing step by step: first understanding the data, then validating diagnostics on real hardware, and only then expanding service capability.</p>
+      <p class="section-lead" data-i18n="journeyIntro">The structural FlightRecord chain is now verified end to end on a public v14 sample. Current work is careful decoding research and older-format coverage — without promoting experiments into production.</p>
     </div>
-    <div class="journey-now"><span class="journey-pulse" aria-hidden="true"></span><span data-i18n="journeyNowLabel">CURRENT POSITION</span><strong data-i18n="journeyNow">FlightRecord structure &amp; data access</strong></div>
+    <div class="journey-now"><span class="journey-pulse" aria-hidden="true"></span><span data-i18n="journeyNowLabel">CURRENT POSITION</span><strong data-i18n="journeyNow">Decoding research &amp; older formats</strong></div>
   </div>
   <div class="journey-stage">
     <div class="journey-track" aria-hidden="true"><span class="journey-fill"></span><span class="journey-comet"></span></div>
     <ol class="journey-points">
       <li class="journey-point is-done" style="--x:4%;--delay:.05s"><span class="journey-node">✓</span><span class="journey-state" data-i18n="journeyDone">ACHIEVED</span><h3 data-i18n="journeyP1Title">Service foundation</h3><p data-i18n="journeyP1Text">Catalogue, error knowledge, repair journal and preliminary diagnostics.</p></li>
-      <li class="journey-point is-done" style="--x:27%;--delay:.25s"><span class="journey-node">✓</span><span class="journey-state" data-i18n="journeyDone">ACHIEVED</span><h3 data-i18n="journeyP2Title">FlightRecord structure</h3><p data-i18n="journeyP2Text">Safe local intake and structural checks for v13–v14 records.</p></li>
-      <li class="journey-point is-current" style="--x:50%;--delay:.5s" aria-current="step"><span class="journey-node"><i></i></span><span class="journey-state" data-i18n="journeyCurrent">WE ARE HERE</span><h3 data-i18n="journeyP3Title">Data access</h3><p data-i18n="journeyP3Text">Deepening FlightRecord structure work toward legitimate data access.</p></li>
+      <li class="journey-point is-done" style="--x:27%;--delay:.25s"><span class="journey-node">✓</span><span class="journey-state" data-i18n="journeyDone">ACHIEVED</span><h3 data-i18n="journeyP2Title">FlightRecord structure</h3><p data-i18n="journeyP2Text">Accepted record index, controlled body reading and end-to-end v14 validation.</p></li>
+      <li class="journey-point is-current" style="--x:50%;--delay:.5s" aria-current="step"><span class="journey-node"><i></i></span><span class="journey-state" data-i18n="journeyCurrent">WE ARE HERE</span><h3 data-i18n="journeyP3Title">Decoding &amp; older formats</h3><p data-i18n="journeyP3Text">AES prototype, type 57 and 253/254 research, synthetic v6–v7 indexers, v8–v11 evidence audit.</p></li>
       <li class="journey-point is-next" style="--x:73%;--delay:.75s"><span class="journey-node">04</span><span class="journey-state" data-i18n="journeyNext">AHEAD</span><h3 data-i18n="journeyP4Title">Hardware validation</h3><p data-i18n="journeyP4Text">Model-specific diagnostics proven on real DJI equipment.</p></li>
       <li class="journey-point is-future" style="--x:96%;--delay:.95s"><span class="journey-node">05</span><span class="journey-state" data-i18n="journeyFuture">LONG-TERM</span><h3 data-i18n="journeyP5Title">Service platform</h3><p data-i18n="journeyP5Text">Calibration, firmware, batteries and repair intelligence.</p></li>
     </ol>
   </div>
   <div class="journey-latest">
-    <div class="journey-latest-mark"><span data-i18n="journeyLatestLabel">LATEST ACCEPTED RESULT</span><strong>Stage 7.3.7</strong></div>
-    <div><h3 data-i18n="journeyLatestTitle">Structural index of verified FlightRecord records</h3><p data-i18n="journeyLatestText">Record order and unknown types are preserved, without interpreting record content.</p></div>
-    <div class="journey-stage-progress"><div><span data-i18n="journeyStageProgress">THIS STAGE</span><strong>100%</strong></div><div class="journey-mini-track" role="progressbar" aria-label="Stage 7.3.7 completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div><small data-i18n="journeyStageNote">Stage completion only — not the whole platform.</small></div>
+    <div class="journey-latest-mark"><span data-i18n="journeyLatestLabel">LATEST DEVELOPMENT</span><strong>Stage 7.3.7–7.3.11</strong></div>
+    <div><h3 data-i18n="journeyLatestTitle">From verified structure to careful decoding research</h3><p data-i18n="journeyLatestText">Stage 7.3.7 was accepted; body reading and the full v14 chain followed. AES uses the official map, while type 57 and 253/254 remain research — production mappings are unchanged.</p></div>
+    <div class="journey-stage-progress"><div><span data-i18n="journeyStageProgress">EVIDENCE BOUNDARY</span><strong data-i18n="journeyStageValue">Research</strong></div><small data-i18n="journeyStageNote">v6–v7 are synthetic-tested; v8–v11 models describe NIST DF folders, not proven model of each file. No platform percentage is claimed.</small></div>
   </div>
-  <div class="journey-horizon"><span data-i18n="journeyHorizonLabel">ON THE HORIZON</span><p><span data-i18n="journeyH1">Telemetry</span><i>·</i><span data-i18n="journeyH2">Hardware modules</span><i>·</i><span data-i18n="journeyH3">Battery &amp; BMS</span><i>·</i><span data-i18n="journeyH4">Calibration</span><i>·</i><span data-i18n="journeyH5">Firmware analysis</span><i>·</i><span data-i18n="journeyH6">Service operations</span><i>·</i><span data-i18n="journeyH7">Repair knowledge</span></p></div>
+  <div class="journey-horizon"><span data-i18n="journeyHorizonLabel">ON THE HORIZON</span><p><span data-i18n="journeyH1">Hardware validation</span><i>·</i><span data-i18n="journeyH2">Telemetry semantics</span><i>·</i><span data-i18n="journeyH3">Battery &amp; BMS</span><i>·</i><span data-i18n="journeyH4">Calibration</span><i>·</i><span data-i18n="journeyH5">Firmware analysis</span><i>·</i><span data-i18n="journeyH6">Service operations</span><i>·</i><span data-i18n="journeyH7">Repair knowledge</span></p></div>
 </section>
 <section class="section" id="about">
   <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT ORION</p>

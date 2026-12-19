@@ -118,13 +118,13 @@ h1{font-size:clamp(44px,14vw,68px)}.hero-cards{left:16px;right:16px;bottom:18px;
 .journey-point p{text-align:center;color:#b7c2ba;font-size:14.5px;line-height:1.58;margin:0 auto;max-width:230px}
 .journey-latest{display:grid;grid-template-columns:220px 1fr 300px;gap:42px;align-items:center;padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .journey-latest-mark span,.journey-stage-progress span{display:block;color:var(--muted);font-size:10.5px;font-weight:850;letter-spacing:.13em}
-.journey-latest-mark strong{display:block;color:var(--lime);font-size:34px;line-height:1.1;margin-top:10px;letter-spacing:-.03em}
+.journey-latest-mark strong{display:block;color:var(--lime);font-size:29px;white-space:nowrap;line-height:1.1;margin-top:10px;letter-spacing:-.03em}
 .journey-latest h3{font-size:24px;line-height:1.25;margin:0 0 9px}.journey-latest p{color:#b7c2ba;line-height:1.6;margin:0;max-width:620px}
 .journey-stage-progress>div:first-child{display:flex;justify-content:space-between;align-items:center}.journey-stage-progress strong{color:var(--lime);font-size:20px}
 .journey-mini-track{height:7px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin:12px 0 10px}
 .journey-mini-track span{display:block;height:100%;width:100%;border-radius:inherit;background:var(--lime);box-shadow:0 0 16px rgba(168,245,46,.55);transform:scaleX(0);transform-origin:left;transition:transform 1.3s .65s cubic-bezier(.22,.8,.24,1)}
 .journey-section.in-view .journey-mini-track span{transform:scaleX(1)}
-.journey-stage-progress small{color:#98a49c;font-size:12px;line-height:1.45}
+.journey-stage-progress small{display:block;margin-top:12px;color:#98a49c;font-size:12.5px;line-height:1.55}
 .journey-horizon{display:flex;gap:34px;align-items:baseline;padding-top:30px}
 .journey-horizon>span{flex:0 0 auto;color:var(--lime);font-size:11px;font-weight:850;letter-spacing:.14em}
 .journey-horizon p{margin:0;color:#d5ddd8;font-size:clamp(17px,2vw,24px);font-weight:650;line-height:1.55}
