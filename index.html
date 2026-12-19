@@ -30,9 +30,9 @@
   <a class="rail-logo" href="#top" aria-label="ORION"><img src="assets/orion-mark.svg" alt="" width="46" height="46"></a>
   <nav class="rail-nav">
     <a href="#top" class="active" aria-current="true"><span class="rail-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.2 12 4l8 7.2"/><path d="M6.5 9.8V20h11V9.8"/><path d="M10 20v-5.2h4V20"/></svg></span><small data-i18n="railHome">HOME</small></a>
+    <a href="#status"><span class="rail-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h4l2.2-5 4 10 2.3-5h4.5"/></svg></span><small data-i18n="railStatus">STATUS</small></a>
     <a href="#directions"><span class="rail-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m8.2 8.2-2.5-2.5M15.8 8.2l2.5-2.5M8.2 15.8l-2.5 2.5M15.8 15.8l2.5 2.5"/><circle cx="4.7" cy="4.7" r="2.2"/><circle cx="19.3" cy="4.7" r="2.2"/><circle cx="4.7" cy="19.3" r="2.2"/><circle cx="19.3" cy="19.3" r="2.2"/><rect x="8" y="8" width="8" height="8" rx="2.4"/><path d="M9.6 12h1.5l.9-1.8 1.2 3.6.9-1.8h.3"/></svg></span><small data-i18n="railPlatform">PLATFORM</small></a>
     <a href="#module"><span class="rail-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><rect x="10.2" y="10.2" width="3.6" height="3.6" rx="1"/><path d="M9.5 7V4M14.5 7V4M9.5 20v-3M14.5 20v-3M7 9.5H4M7 14.5H4M20 9.5h-3M20 14.5h-3"/></svg></span><small data-i18n="railModule">MODULE</small></a>
-    <a href="#status"><span class="rail-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h4l2.2-5 4 10 2.3-5h4.5"/></svg></span><small data-i18n="railStatus">STATUS</small></a>
     <a href="#compatibility"><span class="rail-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/><path d="m8.5 8.5 7 7"/></svg></span><small data-i18n="railCompatibility">SUPPORT</small></a>
     <a href="#principles"><span class="rail-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/><circle cx="12" cy="12" r=".9" fill="currentColor" stroke="none"/></svg></span><small data-i18n="railPrinciples">PRINCIPLES</small></a>
   </nav>
@@ -42,9 +42,9 @@
   <a class="brand" href="#top"><img class="brand-mark" src="assets/orion-mark.svg" alt="" width="42" height="42"><span class="brand-text"><strong>ORION</strong><small>DJI DIAGNOSTICS &amp; SERVICE</small></span></a>
   <nav class="topnav" aria-label="Primary navigation">
     <a href="#top" data-i18n="navHome">HOME</a>
+    <a href="#status" data-i18n="navStatus">STATUS</a>
     <a href="#directions" data-i18n="navPlatform">PLATFORM</a>
     <a href="#module" data-i18n="navModule">ORION DJI</a>
-    <a href="#status" data-i18n="navStatus">STATUS</a>
     <a href="#compatibility" data-i18n="navCompatibility">COMPATIBILITY</a>
     <a href="#principles" data-i18n="navPrinciples">PRINCIPLES</a>
   </nav>
@@ -78,6 +78,51 @@
     <article><strong>04</strong><h3 data-i18n="hc4t">CALIBRATION</h3><p data-i18n="hc4">Research into service procedures for replaced components.</p><span class="tag plan">Planned</span></article>
   </div>
 </section>
+<section class="section status-section" id="status" aria-labelledby="status-title">
+  <div class="status-heading">
+    <div>
+      <p class="eyebrow" data-i18n="statusEyebrow">DEVELOPMENT STATUS</p>
+      <h2 id="status-title" data-i18n="statusHeading">Progress built on verified milestones</h2>
+      <p class="section-lead" data-i18n="statusIntro">A transparent view of what is implemented, what is being explored and what still requires real-hardware validation.</p>
+    </div>
+    <div class="status-updated"><span class="status-live-dot"></span><span data-i18n="statusUpdated">LAST VERIFIED UPDATE</span><strong>19.12.2026</strong></div>
+  </div>
+  <div class="progress-layout">
+    <article class="milestone-card">
+      <div class="milestone-top"><span class="milestone-label" data-i18n="milestoneLabel">LATEST ACCEPTED MILESTONE</span><span class="tag impl" data-i18n="milestoneDone">ACCEPTED</span></div>
+      <div class="milestone-number">7.3.7</div>
+      <h3 data-i18n="milestoneTitle">Structural index of verified FlightRecord records</h3>
+      <p data-i18n="milestoneText">The parser now builds a structural index while preserving record order and unknown types, without interpreting record bodies.</p>
+      <div class="milestone-progress-head"><span data-i18n="milestoneProgress">MILESTONE COMPLETION</span><strong>100%</strong></div>
+      <div class="progress-track" role="progressbar" aria-label="Accepted milestone completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div>
+      <p class="milestone-footnote" data-i18n="milestoneFootnote">100% refers only to this accepted milestone — not to the entire ORION platform.</p>
+    </article>
+    <aside class="overall-card">
+      <span class="overall-kicker" data-i18n="overallKicker">WHOLE PLATFORM</span>
+      <strong class="overall-value">—</strong>
+      <h3 data-i18n="overallTitle">Overall percentage not published</h3>
+      <p data-i18n="overallText">The full platform scope is still evolving. A global percentage would be misleading until milestones and their weights are formally defined.</p>
+      <div class="overall-rule"><span></span></div>
+      <small data-i18n="overallNote">No decorative or estimated progress figures.</small>
+    </aside>
+  </div>
+  <div class="status-subheading"><div><p class="eyebrow" data-i18n="timelineEyebrow">DEVELOPMENT TRACK</p><h3 data-i18n="timelineTitle">From foundations to verified hardware work</h3></div><span class="status-caption" data-i18n="timelineCaption">Current position is highlighted</span></div>
+  <div class="milestone-track">
+    <article class="track-item done"><span class="track-index">01</span><div><span class="track-state" data-i18n="trackDone">FOUNDATION IN PLACE</span><h4 data-i18n="trackFoundationTitle">Core application and service records</h4><p data-i18n="trackFoundationText">Reference catalogue, error database, repair journal and preliminary diagnostic workflows.</p></div></article>
+    <article class="track-item current"><span class="track-index">02</span><div><span class="track-state" data-i18n="trackCurrent">CURRENT RESEARCH</span><h4 data-i18n="trackCurrentTitle">FlightRecord structure and data access</h4><p data-i18n="trackCurrentText">Structural parsing and indexing are being developed with strict boundaries and explicit validation.</p></div></article>
+    <article class="track-item pending"><span class="track-index">03</span><div><span class="track-state" data-i18n="trackPending">REQUIRES VALIDATION</span><h4 data-i18n="trackHardwareTitle">Real-device diagnostics</h4><p data-i18n="trackHardwareText">Model-specific checks and hardware workflows must be validated on actual DJI equipment.</p></div></article>
+    <article class="track-item future"><span class="track-index">04</span><div><span class="track-state" data-i18n="trackFuture">FUTURE DEVELOPMENT</span><h4 data-i18n="trackFutureTitle">Calibration, firmware and repair intelligence</h4><p data-i18n="trackFutureText">Advanced service functions will be introduced only when their technical basis is established.</p></div></article>
+  </div>
+  <div class="status-subheading modules-heading"><div><p class="eyebrow" data-i18n="moduleStatusEyebrow">CAPABILITY MAP</p><h3 data-i18n="moduleStatusTitle">Status by platform direction</h3></div></div>
+  <div class="status-module-grid">
+    <article class="status-module"><span class="module-code">01 / DATA</span><h4>Flight Data &amp; Logs</h4><span class="tag exp" data-i18n="statusExperimental">EXPERIMENTAL</span><p data-i18n="moduleFlightText">Structural FlightRecord analysis and indexing. Telemetry interpretation is not claimed.</p></article>
+    <article class="status-module"><span class="module-code">02 / SERVICE</span><h4 data-i18n="moduleServiceTitle">Repair records &amp; error knowledge</h4><span class="tag impl" data-i18n="statusImplemented">IMPLEMENTED</span><p data-i18n="moduleServiceText">Reference catalogue, error records and repair journal are available in the current application.</p></article>
+    <article class="status-module"><span class="module-code">03 / HARDWARE</span><h4 data-i18n="moduleHardwareTitle">Hardware diagnostics</h4><span class="tag unv" data-i18n="statusUnverified">UNVERIFIED</span><p data-i18n="moduleHardwareText">Real-device connectivity and model-specific diagnostic coverage still need hardware testing.</p></article>
+    <article class="status-module"><span class="module-code">04 / SERVICE</span><h4 data-i18n="moduleCalibrationTitle">Calibration workflows</h4><span class="tag plan" data-i18n="statusPlanned">PLANNED</span><p data-i18n="moduleCalibrationText">Service procedures and calibration after component replacement remain future work.</p></article>
+    <article class="status-module"><span class="module-code">05 / POWER</span><h4>Battery &amp; BMS</h4><span class="tag plan" data-i18n="statusPlanned">PLANNED</span><p data-i18n="moduleBatteryText">Battery cell, cycle and protection-state analysis is a planned direction.</p></article>
+    <article class="status-module"><span class="module-code">06 / FIRMWARE</span><h4>Firmware Intelligence</h4><span class="tag plan" data-i18n="statusPlanned">PLANNED</span><p data-i18n="moduleFirmwareText">Firmware compatibility and change analysis remain planned research areas.</p></article>
+  </div>
+</section>
 <section class="section" id="about">
   <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT ORION</p>
   <h2 data-i18n="aboutTitle">One system for the entire repair lifecycle</h2>
@@ -95,15 +140,7 @@
     <p class="section-lead" data-i18n="modText">The first module already includes a reference catalogue, an error database, a repair journal, preliminary diagnostics and local compatibility checks. Structural FlightRecord v13–v14 work is experimental.</p>
     <p class="warning" data-i18n="modWarning">The first reference line-up is Mini 2, Mini 3 and Mini 4K. That does not mean full or partial support for these models: the features have not yet been verified on real hardware.</p>
   </div>
-  <div class="status-panel" id="status">
-    <h3 data-i18n="statusTitle">Capability status</h3>
-    <dl>
-      <div><dt><span class="dot impl"></span>Implemented</dt><dd data-i18n="stImpl">Reference catalogue, error database, repair journal, preliminary diagnostics and local compatibility checks.</dd></div>
-      <div><dt><span class="dot exp"></span>Experimental</dt><dd data-i18n="stExp">Structural FlightRecord v13–v14 work and preparation for legitimate key retrieval through the official mechanism.</dd></div>
-      <div><dt><span class="dot plan"></span>Planned</dt><dd data-i18n="stPlan">Deeper module diagnostics, batteries and BMS, calibration, firmware intelligence and service operations.</dd></div>
-      <div><dt><span class="dot unv"></span>Unverified</dt><dd data-i18n="stUnv">Work with real drones, calibration after component replacement and model compatibility still require hardware verification.</dd></div>
-    </dl>
-  </div>
+
 </section>
 <section class="section compatibility" id="compatibility" aria-labelledby="compat-title">
   <p class="eyebrow" data-i18n="compatEyebrow">MODEL COMPATIBILITY</p>
