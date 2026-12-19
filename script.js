@@ -24,3 +24,6 @@ function setLang(lang,saveChoice=false){
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang,true)));
 let saved='en';try{saved=localStorage.getItem('orion-lang-choice')||'en'}catch(e){}
 setLang(saved);
+const railLinks=[...document.querySelectorAll('.rail-nav a')];
+function setActiveRail(link){railLinks.forEach(a=>{const on=a===link;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+railLinks.forEach(a=>a.addEventListener('click',()=>setActiveRail(a)));
