@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#111827"/><circle cx="32" cy="32" r="7" fill="#a8f52e"/><path d="M32 32 14 14M32 32l18-18M32 32 14 50M32 32l18 18" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/><g fill="#fff"><circle cx="13" cy="13" r="5"/><circle cx="51" cy="13" r="5"/><circle cx="13" cy="51" r="5"/><circle cx="51" cy="51" r="5"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ORION">
+  <defs>
+    <linearGradient id="core" x1="18" y1="14" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d8ff7a"/>
+      <stop offset="1" stop-color="#8ee51f"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="17" fill="#0b0f12"/>
+  <rect x="3.75" y="3.75" width="56.5" height="56.5" rx="16.25" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
+  <ellipse cx="32" cy="32" rx="21" ry="10.5" fill="none" stroke="#a8f52e" stroke-opacity=".55" stroke-width="2" transform="rotate(-24 32 32)"/>
+  <path d="M32 32 17.5 19.5M32 32l14.5-12.5M32 32 17.5 44.5M32 32l14.5 12.5" stroke="#d7ded9" stroke-opacity=".82" stroke-width="2.4" stroke-linecap="round"/>
+  <g fill="#0b0f12" stroke="#f4f7f5" stroke-width="2.4">
+    <circle cx="16" cy="18" r="4.6"/>
+    <circle cx="48" cy="18" r="4.6"/>
+    <circle cx="16" cy="46" r="4.6"/>
+    <circle cx="48" cy="46" r="4.6"/>
+  </g>
+  <circle cx="32" cy="32" r="10.5" fill="url(#core)"/>
+  <path d="M25.5 32h3.7l1.7-3.4 2.7 6.8 1.7-3.4h3.2" fill="none" stroke="#071007" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
