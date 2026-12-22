@@ -1,20 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ORION">
-  <defs>
-    <linearGradient id="core" x1="18" y1="14" x2="48" y2="52" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#d8ff7a"/>
-      <stop offset="1" stop-color="#8ee51f"/>
-    </linearGradient>
-  </defs>
-  <rect x="3" y="3" width="58" height="58" rx="17" fill="#0b0f12"/>
-  <rect x="3.75" y="3.75" width="56.5" height="56.5" rx="16.25" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
-  <ellipse cx="32" cy="32" rx="21" ry="10.5" fill="none" stroke="#a8f52e" stroke-opacity=".55" stroke-width="2" transform="rotate(-24 32 32)"/>
-  <path d="M32 32 17.5 19.5M32 32l14.5-12.5M32 32 17.5 44.5M32 32l14.5 12.5" stroke="#d7ded9" stroke-opacity=".82" stroke-width="2.4" stroke-linecap="round"/>
-  <g fill="#0b0f12" stroke="#f4f7f5" stroke-width="2.4">
-    <circle cx="16" cy="18" r="4.6"/>
-    <circle cx="48" cy="18" r="4.6"/>
-    <circle cx="16" cy="46" r="4.6"/>
-    <circle cx="48" cy="46" r="4.6"/>
-  </g>
-  <circle cx="32" cy="32" r="10.5" fill="url(#core)"/>
-  <path d="M25.5 32h3.7l1.7-3.4 2.7 6.8 1.7-3.4h3.2" fill="none" stroke="#071007" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="ORION emblem">
+  <title>ORION emblem</title>
+  <rect x="2" y="2" width="96" height="96" rx="24" fill="#0b0f12"/>
+  <circle cx="50" cy="50" r="30" fill="none" stroke="#5a5a5a" stroke-width="11"/>
+  <circle cx="50" cy="50" r="16" fill="#84f51e"/>
+  <circle cx="50" cy="20" r="8.5" fill="#84f51e"/>
+  <circle cx="80" cy="50" r="8.5" fill="#84f51e"/>
+  <circle cx="50" cy="80" r="8.5" fill="#84f51e"/>
+  <circle cx="20" cy="50" r="8.5" fill="#84f51e"/>
 </svg>
